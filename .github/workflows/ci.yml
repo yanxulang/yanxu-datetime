@@ -20,7 +20,7 @@ jobs:
         with:
           repository: YanXuLang/yanxu
           path: .yanxu-current
-          ref: v1.1.8
+          ref: v1.2.1
       - name: 构建当前稳定言序
         run: cargo build --manifest-path .yanxu-current/Cargo.toml --locked --bin yanxu
       - name: 清单、权限与文档结构
@@ -33,7 +33,7 @@ jobs:
           test -d examples
           test -d tests
           test -d benchmarks
-          grep -F '言序 = ">=1.1.6"' 言序.toml
+          grep -F '言序 = ">=1.2.1"' 言序.toml
           grep -F '许可 = "MIT"' 言序.toml
           grep -F '文件 = []' 言序.toml
           grep -F '网络 = []' 言序.toml
@@ -101,7 +101,7 @@ jobs:
           fi
 
   compatibility:
-    name: 言序 1.1.6 · ${{ matrix.os }}
+    name: 言序 1.2.1 · ${{ matrix.os }}
     strategy:
       fail-fast: false
       matrix:
@@ -113,7 +113,7 @@ jobs:
         with:
           repository: YanXuLang/yanxu
           path: .yanxu-minimum
-          ref: v1.1.6
+          ref: v1.2.1
       - name: 构建最低言序
         run: cargo build --manifest-path .yanxu-minimum/Cargo.toml --locked --bin yanxu
       - name: 跨平台兼容验证
