@@ -2,7 +2,7 @@
 
 言时（`yanxu-datetime`）是面向言序 1.2.1+ 的稳定日期时间库。它以不可变值对象表示公历日期、日内时间、固定偏移时区、毫秒精度日期时间和固定时长，并通过可注入时钟让定时器与超时逻辑可确定测试。
 
-当前稳定线为 1.0，清单版本为 `1.0.0`。
+当前稳定线为 1.x，清单版本为 `1.1.0`。
 
 ## 主要能力
 
@@ -18,14 +18,14 @@
 ## 安装
 
 ```sh
-yanbao add datetime --package 言时 --version "^1.0"
+yanbao add datetime --package 言时 --version "^1.1"
 ```
 
 或在 `言序.toml`中显式声明：
 
 ```toml
 [依赖]
-言时 = { git = "https://github.com/yanxulang/yanxu-datetime.git", 修订 = "v1.0.0", 版 = "^1.0" }
+言时 = { git = "https://github.com/yanxulang/yanxu-datetime.git", 修订 = "v1.1.0", 版 = "^1.1" }
 ```
 
 ## 五分钟上手
